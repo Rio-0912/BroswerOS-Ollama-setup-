@@ -44,6 +44,11 @@ download apptainer and run the docker in that
  apptainer run --nv ollama_latest.sif serve
 ```
 
+```bash
+#load the model into the mem
+apptainer exec ollama_latest.sif ollama run qwen3:32b
+```
+
 Expected model to use
 My order for BrowserOS
 1. qwen3:32b ⭐⭐⭐⭐⭐
